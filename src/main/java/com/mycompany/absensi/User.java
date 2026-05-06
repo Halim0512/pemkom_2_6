@@ -3,21 +3,13 @@ package com.mycompany.absensi;
 public class User {
 
     private String uidRfid;
-    private String idKaryawan;
     private String namaLengkap;
     private String nim;
     private String programStudi;
 
-    public User() {
-    }
-
-    public User(String uidRfid, String idKaryawan, String namaLengkap, String programStudi, String nim) {
-        this.uidRfid = uidRfid;
-        this.idKaryawan = idKaryawan;
-        this.namaLengkap = namaLengkap;
-        this.programStudi = programStudi;
-        this.nim = nim;
-    }
+    private String username;
+    private String password;
+    private String role;
 
     public String getUidRfid() {
         return uidRfid;
@@ -25,14 +17,6 @@ public class User {
 
     public void setUidRfid(String uidRfid) {
         this.uidRfid = uidRfid;
-    }
-
-    public String getIdKaryawan() {
-        return idKaryawan;
-    }
-
-    public void setIdKaryawan(String idKaryawan) {
-        this.idKaryawan = idKaryawan;
     }
 
     public String getNamaLengkap() {
@@ -43,14 +27,6 @@ public class User {
         this.namaLengkap = namaLengkap;
     }
 
-    public String getProgramStudi() {
-        return programStudi;
-    }
-
-    public void setProgramStudi(String programStudi) {
-        this.programStudi = programStudi;
-    }
-
     public String getNim() {
         return nim;
     }
@@ -59,14 +35,35 @@ public class User {
         this.nim = nim;
     }
 
-    @Override
-    public String toString() {
-        return "Karyawan{" +
-                "uidRfid=" + uidRfid +
-                ", idKaryawan=" + idKaryawan +
-                ", namaLengkap=" + namaLengkap +
-                ", nim=" + nim +
-                ", programStudi=" + programStudi +
-                '}';
+    public String getProgramStudi() {
+        return programStudi;
+    }
+
+    public void setProgramStudi(String programStudi) {
+        this.programStudi = programStudi;
+    }
+
+    public String getUsername() {
+        return username;
+    }
+
+    public void setUsername(String username) {
+        this.username = username;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
+
+    public String getRole() {
+        return role;
+    }
+
+    public void setRole(String role) {
+        this.role = role;
     }
 }

@@ -4,28 +4,9 @@ import java.time.LocalDateTime;
 
 public class LogAbsensi {
 
-    private String idLog;
     private String uidRfid;
     private LocalDateTime waktuTap;
     private String status;
-
-    public LogAbsensi() {
-    }
-
-    public LogAbsensi(String idLog, String uidRfid, LocalDateTime waktuTap, String status) {
-        this.idLog = idLog;
-        this.uidRfid = uidRfid;
-        this.waktuTap = waktuTap;
-        this.status = status;
-    }
-
-    public String getIdLog() {
-        return idLog;
-    }
-
-    public void setIdLog(String idLog) {
-        this.idLog = idLog;
-    }
 
     public String getUidRfid() {
         return uidRfid;
@@ -49,15 +30,5 @@ public class LogAbsensi {
 
     public void setStatus(String status) {
         this.status = status;
-    }
-
-    @Override
-    public String toString() {
-        return "LogAbsensi{" +
-                "idLog=" + idLog +
-                ", uidRfid=" + uidRfid +
-                ", waktuTap=" + waktuTap +
-                ", status=" + status +
-                '}';
     }
 }
